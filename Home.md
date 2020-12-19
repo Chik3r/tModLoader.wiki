@@ -1,4 +1,8 @@
 # tML install instructions (`1.4_mergedtesting`)
+(This is not an official alpha/beta/whatever)
+
+***
+
 Before you download tML for 1.4, I want you to know that almost no mods are available for 1.4 yet. It's also probably full of bugs.
 If you still want to download tML for 1.4, here are the instructions: 
 1) Go to the [releases](https://github.com/Chik3r/tModLoader/releases) page in my fork and download the latest `tModLoader.zip`
