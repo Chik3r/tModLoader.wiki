@@ -5,7 +5,7 @@
 
 Before you download tML for 1.4, I want you to know that almost no mods are available for 1.4 yet. It's also probably full of bugs.
 If you still want to download tML for 1.4, here are the instructions: 
-1) Go to the [releases](https://github.com/Chik3r/tModLoader/releases) page in my fork and download the latest `tModLoader.zip`
+1) Go to the [releases](https://github.com/Chik3r/tModLoader/releases) page in my fork and download the latest `tModLoader.zip` if you only want to play. If you want to compile mods, download `tModLoader_ModDevelopment.zip`
 2) Find your tML install folder: <br/> ![Video](https://i.imgur.com/eDukS7R.gif)
 3) Now, there are 3 options to install tML for 1.4
     1) Option 1: Rename your `tModLoader` folder to `tModLoader_13` or something similar and extract the `tModLoader.zip` to a folder named `tModLoader`. Then, run tML through steam to play on 1.4 <br/>
