@@ -1,0 +1,7 @@
+- https://github.com/Mirsario/TerrariaOverhaul/tree/1.4
+- https://github.com/Chik3r/HEROsMod
+- https://github.com/Steviegt6/HappinessRemoval
+- https://github.com/Chik3r/CrystiliumMod
+- https://github.com/Chik3r/WorldGenPreviewer
+- https://github.com/Chik3r/ModdersToolkit
+- https://github.com/Steviegt6/BetterZoom
